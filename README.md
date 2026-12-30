@@ -47,6 +47,8 @@ data-driven business decision-making.
 
 ## 📸 Dashboard Preview
 
+![Sales Performance & Profitability Analysis](./Awesome%20chocolate.png)
+
 
 ## 🗂️ Project Structure
 awesome-chocolates-sales-analysis/
