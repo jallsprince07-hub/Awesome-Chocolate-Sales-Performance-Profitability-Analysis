@@ -46,7 +46,7 @@ data-driven business decision-making.
 
 
 ## 📸 Dashboard Preview
-"C:\Users\jalls\OneDrive\Pictures\Screenshots\Screenshot 2026-12-30 222331.png"
+
 
 ## 🗂️ Project Structure
 awesome-chocolates-sales-analysis/
